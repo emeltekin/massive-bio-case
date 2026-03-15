@@ -1,0 +1,7 @@
+FROM python:3.10-slim
+
+ENV DEBIAN_FRONTEND=noninteractive
+
+RUN pip install --no-cache-dir NanoPlot biopython pandas seaborn matplotlib
+
+CMD ["bash"]

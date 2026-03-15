@@ -1,0 +1,8 @@
+/work
+/.venv
+/results
+/.nextflow
+/.idea
+nextflow
+.nextflow.log
+.nextflow.log.1
